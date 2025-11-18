@@ -6,14 +6,6 @@
 
 const char kWindowTitle[] = "LC1C_24_ユズリハ_カズマ";
 
-/// クォータニオンの1行表示（背景なし）
-void DrawRowQuaternion(int x, int y, const char* label, const Quaternion& q){
-	Novice::ScreenPrintf(
-		x, y, "%-12s | %6.2f  %6.2f  %6.2f  %6.2f",
-		label, q.x, q.y, q.z, q.w
-	);
-}
-
 // Windowsアプリでのエントリーポイント(main関数)
 int WINAPI WinMain(HINSTANCE, HINSTANCE, LPSTR, int){
 
